@@ -6,4 +6,5 @@ dependencies:
   - xeus-python
   - ipywidgets
   - bqplot
+  - ipycanvas
   - numpy
