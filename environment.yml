@@ -7,4 +7,5 @@ dependencies:
   - ipywidgets
   - bqplot
   - ipycanvas
+  - anywidget
   - numpy
